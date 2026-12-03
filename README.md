@@ -9,6 +9,8 @@
 
 因應疫情，本網站用意為展示第 60 屆中原攝影社之展覽「Find Thyself」作品。
 
+🔗 網站：<https://gaeunhome.github.io/Find_thyself/>
+
 本屆展覽分為三期，由中原大學第 60 屆攝影社所有幹部以及三位評審，共同選出每期前三名以及兩名佳作。
 
 > **備註：**
@@ -56,24 +58,26 @@
 
 ```
 Find_thyself/
-├── index.html              # 首頁
+├── index.html              # 展覽入口
 ├── page/                   # 子頁面
-│   ├── nav.html            # 導覽列
-│   ├── first.html          # 第一期作品
-│   ├── second.html         # 第二期作品
-│   ├── third.html          # 第三期作品
-│   ├── otherwork.html      # 其他作品
-│   └── teach.html          # 教學頁面
+│   ├── nav.html            # 主視覺理念
+│   ├── first.html          # 第一期得獎作品
+│   ├── second.html         # 第二期得獎作品
+│   ├── third.html          # 第三期得獎作品
+│   ├── otherwork.html      # 其餘優良作品
+│   └── teach.html          # 相關指導老師
 ├── css/                    # 樣式表
-│   ├── css_index.css
-│   ├── css_nav.css
-│   ├── css_work.css
-│   ├── css_work1.css
-│   ├── css_otherwork.css
-│   └── css_teach.css
-├── js/                     # JavaScript
-│   ├── index.js
-│   └── rippleeffect.js
-├── pic/                    # 展覽作品圖片
+│   ├── css_index.css       # 展覽入口
+│   ├── css_nav.css         # 主視覺理念
+│   ├── css_work1.css       # 第一期
+│   ├── css_work.css        # 第二、三期
+│   ├── css_otherwork.css   # 其餘優良作品
+│   └── css_teach.css       # 相關指導老師
+├── js/
+│   ├── index.js            # 入口頁流星效果
+│   └── rippleeffect.js     # 按鈕漣漪效果
+├── images/                 # 展覽作品與網站圖片
 └── README.md
 ```
+
+> GitHub Pages 由 `main` 分支根目錄發佈，`index.html` 須留在根目錄。檔名一律小寫、副檔名統一 `.jpg`（GitHub Pages 區分大小寫）。
