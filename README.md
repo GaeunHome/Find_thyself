@@ -47,12 +47,29 @@
 | | 大基 | 老師 |
 | | 黃騰緯 | 老師 |
 
+## 網站設計
+
+```
+index.html（展覽入口：流星夜空 + 「前往觀看展覽」按鈕）
+   └─▶ page/nav.html（主視覺理念）
+          ├─ first.html     第一期「Love」得獎作品
+          ├─ second.html    第二期「Remembrance」得獎作品
+          ├─ third.html     第三期「Nowadays」得獎作品
+          ├─ otherwork.html 其餘優良作品
+          └─ teach.html     相關指導老師
+```
+
+- **展覽入口**：`js/index.js` 以 JavaScript 隨機產生 40 顆流星並錯開動畫延遲，搭配 CSS 動畫營造夜空效果；入口按鈕使用 `js/rippleeffect.js` 的點擊漣漪效果。
+- **子頁面**：共用 Bootstrap 5 的導覽列（小螢幕自動收合成選單按鈕），可在各期作品、理念與指導老師頁面之間切換。
+- **樣式**：每個頁面有各自的樣式表，第二、三期版面相同，共用 `css_work.css`。
+- **部署**：純靜態網站，以 GitHub Pages 發佈，不需要後端。
+
 ## 技術資訊
 
 | 項目 | 說明 |
 |------|------|
-| **前端** | HTML、CSS、JavaScript、Bootstrap |
-| **類型** | 靜態網站 |
+| **前端** | HTML、CSS、JavaScript、Bootstrap 5（CDN） |
+| **類型** | 靜態網站（GitHub Pages） |
 
 ## 專案結構
 
@@ -79,5 +96,3 @@ Find_thyself/
 ├── images/                 # 展覽作品與網站圖片
 └── README.md
 ```
-
-> GitHub Pages 由 `main` 分支根目錄發佈，`index.html` 須留在根目錄。檔名一律小寫、副檔名統一 `.jpg`（GitHub Pages 區分大小寫）。
